@@ -1,0 +1,3 @@
+[submodule "olfactory"]
+	path = olfactory
+	url = https://github.com/touchnggrass/olfactory.git
